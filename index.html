@@ -163,8 +163,34 @@
       animation: notifPop 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
+    /* Intro Truck Animation */
+    @keyframes truckDrive {
+      0% { transform: translateX(-110%); }
+      72% { transform: translateX(0%); }
+      100% { transform: translateX(135%); }
+    }
+    @keyframes wheelSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes fadeUpIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .intro-truck-wrap {
+      animation: truckDrive 3.4s cubic-bezier(0.22, 0.9, 0.36, 1) forwards;
+    }
+    .intro-wheel {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: wheelSpin 0.45s linear infinite;
+    }
+    .intro-fade-up {
+      animation: fadeUpIn 0.8s ease-out forwards;
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      .float-soft, .cs-mouth, .cs-hand, .cs-notif-pop { animation: none !important; }
+      .float-soft, .cs-mouth, .cs-hand, .cs-notif-pop, .intro-truck-wrap, .intro-wheel, .intro-fade-up { animation: none !important; }
       .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
     }
 
@@ -180,6 +206,45 @@
   </style>
 </head>
 <body class="bg-brandLight text-brandNavy dark:bg-brandNavy dark:text-slate-100 antialiased selection:bg-brandYellow selection:text-brandNavy">
+
+  <!-- OPENING INTRO ANIMATION (3.5 Detik, Sekali per Sesi) -->
+  <div id="intro-overlay" class="fixed inset-0 z-[100] bg-brandNavy flex flex-col items-center justify-center px-6 transition-opacity duration-700" role="dialog" aria-label="Intro Sedot WC Tambun Utara">
+    <button id="skip-intro" type="button" class="absolute top-6 right-6 px-4 py-2 rounded-full bg-white/10 hover:bg-brandYellow hover:text-brandNavy border border-white/20 text-xs font-bold text-slate-100 transition">
+      Skip Intro <i class="fa-solid fa-forward ml-1"></i>
+    </button>
+
+    <div class="text-center intro-fade-up">
+      <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-brandBlue/25 border border-brandYellow/50 text-brandYellow mb-4 shadow-lg">
+        <i class="fa-solid fa-water text-3xl"></i>
+      </div>
+      <p class="text-xs sm:text-sm font-bold tracking-[0.26em] text-brandYellow yellow-outline uppercase">Welcome To</p>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mt-1">SEDOT WC TAMBUN UTARA</h2>
+      <p class="text-xs sm:text-sm text-slate-300 mt-2">Jasa Pembersih Septictank &amp; Saluran Mampet</p>
+    </div>
+
+    <div class="relative w-full max-w-3xl h-32 mt-8 overflow-hidden">
+      <div class="absolute bottom-3 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-brandYellow/60 to-transparent"></div>
+      <div class="intro-truck-wrap absolute bottom-3 left-1/2 -ml-32 w-64">
+        <svg viewBox="0 0 280 110" class="w-full h-auto drop-shadow-[0_12px_20px_rgba(0,0,0,0.65)]" xmlns="http://www.w3.org/2000/svg" aria-label="Truk Sedot WC Tambun Utara">
+          <ellipse cx="22" cy="84" rx="14" ry="5" fill="rgba(253,224,71,0.22)" />
+          <rect x="40" y="34" width="128" height="44" rx="16" fill="#0D9488" stroke="#FDE047" stroke-width="2" />
+          <rect x="48" y="42" width="112" height="10" rx="5" fill="rgba(255,255,255,0.18)" />
+          <text x="104" y="62" text-anchor="middle" fill="#FDE047" font-family="Inter, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.8">TAMBUN UTARA</text>
+          <path d="M174 42h38l18 20v16h-56z" fill="#0B1220" stroke="#22D3EE" stroke-width="2" />
+          <path d="M180 48h26l12 13h-38z" fill="rgba(253,224,71,0.25)" />
+          <rect x="34" y="74" width="202" height="8" rx="4" fill="#1E293B" />
+          <g class="intro-wheel">
+            <circle cx="82" cy="86" r="14" fill="#0B1220" stroke="#FDE047" stroke-width="3" />
+            <circle cx="82" cy="86" r="5" fill="#FDE047" />
+          </g>
+          <g class="intro-wheel">
+            <circle cx="198" cy="86" r="14" fill="#0B1220" stroke="#FDE047" stroke-width="3" />
+            <circle cx="198" cy="86" r="5" fill="#FDE047" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
 
   <!-- Ambient Liquid Orbs -->
   <div class="ambient-orb w-96 h-96 bg-brandBlue -top-20 -left-20" aria-hidden="true"></div>
@@ -613,6 +678,33 @@
         currentLang = localStorage.getItem('cf_lang') || 'id';
       } catch (e) {
         currentLang = 'id';
+      }
+
+      // Intro Animation Handler (Sekali per sesi, hormati reduced motion)
+      const introOverlay = document.getElementById('intro-overlay');
+      const skipIntroBtn = document.getElementById('skip-intro');
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function hideIntro() {
+        if (!introOverlay) return;
+        introOverlay.style.opacity = '0';
+        introOverlay.style.pointerEvents = 'none';
+        setTimeout(() => { introOverlay.style.display = 'none'; }, 650);
+        try { sessionStorage.setItem('wtu_intro_seen', '1'); } catch (e) { /* ignore */ }
+      }
+
+      let introSeen = false;
+      try { introSeen = Boolean(sessionStorage.getItem('wtu_intro_seen')); } catch (e) { introSeen = false; }
+
+      if (introOverlay) {
+        if (introSeen || prefersReduced) {
+          introOverlay.style.display = 'none';
+        } else {
+          setTimeout(hideIntro, 3600);
+        }
+      }
+      if (skipIntroBtn) {
+        skipIntroBtn.addEventListener('click', hideIntro);
       }
 
       function openWA(serviceName) {
