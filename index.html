@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="id" class="dark scroll-smooth">
 <head>
@@ -51,25 +52,16 @@
         "name": "Sedot WC Tambun Utara",
         "description": "Jasa pembersih septictank dan sedot WC di Karangsatria, Kec. Tambun Utara, Kabupaten Bekasi.",
         "telephone": "+62895636324037",
-      border: 1px solid rgba(13, 148, 136, 0.16);
-      box-shadow:
-        0 18px 40px -18px rgba(11, 18, 32, 0.18),
-        inset 0 1px 0 rgba(255, 255, 255, 0.95);
-      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .dark .liquid-glass {
-      background: linear-gradient(145deg, rgba(13, 148, 136, 0.24), rgba(11, 18, 32, 0.78));
-      backdrop-filter: blur(24px) saturate(175%);
-      -webkit-backdrop-filter: blur(24px) saturate(175%);
-      border: 1px solid rgba(34, 211, 238, 0.18);
-      box-shadow:
-        0 22px 48px -20px rgba(0, 0, 0, 0.78),
-        inset 0 1px 0 rgba(255, 255, 255, 0.12),
-        inset 0 -1px 0 rgba(245, 158, 11, 0.18);
-    }
-    .liquid-glass:hover {
-      border-color: rgba(245, 158, 11, 0.5);
-    }
+        "openingHours": "Mo-Su 07:00-17:00",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jl. Raya Bumi Anggrek No.21, Karangsatria, Kec. Tambun Utara",
+          "addressLocality": "Kabupaten Bekasi",
+          "addressRegion": "Jawa Barat",
+          "postalCode": "17510",
+          "addressCountry": "ID"
+        }
+      }
     ]
   }
   </script>
@@ -489,8 +481,8 @@
 
     <!-- AREA LAYANAN (Tanpa link Google Maps) -->
     <section id="area" class="py-16 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-4xl mx-auto">
-        <div class="liquid-glass reveal rounded-3xl p-7 sm:p-9 text-center">
+      <div class="max-w-6xl mx-auto">
+        <div class="liquid-glass reveal rounded-3xl p-7 sm:p-10 text-center">
           <h2 class="text-2xl sm:text-3xl font-extrabold" data-i18n="area_title">Area Layanan &amp; Alamat Kami</h2>
           <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
             Jl. Raya Bumi Anggrek No.21, Karangsatria, Kec. Tambun Utara, Kabupaten Bekasi, Jawa Barat 17510.
@@ -498,10 +490,37 @@
           <p class="mt-2 text-xs font-bold text-brandBlue dark:text-brandYellow">
             <i class="fa-regular fa-clock mr-1"></i> Jam Buka - Tutup: 07:00 - 17:00
           </p>
-          <div class="flex flex-wrap justify-center gap-2 mt-5 text-xs font-bold">
-            <span class="px-3 py-1.5 rounded-lg bg-brandBlue text-brandYellow">Karangsatria</span>
-            <span class="px-3 py-1.5 rounded-lg bg-brandBlue text-brandYellow">Tambun Utara</span>
-            <span class="px-3 py-1.5 rounded-lg bg-brandBlue text-brandYellow">Kabupaten Bekasi &amp; Sekitarnya</span>
+
+          <div class="grid md:grid-cols-2 gap-6 mt-8 text-left">
+            <!-- Tambun Utara -->
+            <div class="rounded-2xl bg-brandBlue/10 dark:bg-white/5 border border-brandBlue/20 dark:border-brandYellow/25 p-5 sm:p-6">
+              <div class="flex items-center gap-2.5 mb-3">
+                <span class="w-8 h-8 rounded-lg bg-brandBlue text-brandYellow flex items-center justify-center text-sm shrink-0">
+                  <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <h3 class="font-extrabold text-sm sm:text-base text-brandBlue dark:text-brandYellow uppercase tracking-wide">
+                  Melayani Tambun Utara
+                </h3>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Karangsatria, Vila Mutiara Gading 2, Bumi Anggrek, Pisangan, Vila Anggrek, Gabus, Kali Bisa, Grandwood, Taman Nirwana 1, Taman Nirwana 2, Alamanda Regency, Taman Alamanda, Mutiara Gading Riviera, Satria Jaya Permai, Perumahan Griya, Griya Pesona Satria Jaya, Perumahan Mutiara, Griya Kota Bekasi 2, The Palm Residence, Darmawangsa, Griya Padma, Graha Prima Lama, Taman Kintamani, Prima Regency 2, Karangsatria Green Residence 1, Satria Jaya, Satria Residence, Jejalenjaya, Perum BSI, Kabupaten Bekasi, Bumi Mutiara Sejahtera 3, Permata Griya Satria, Griya Srimahi Indah, Bumi Surya Nusantara 2, Perumahan Baru Cluster Britania Bekasi, Harmony Residence, Gracia Ayu, Sahara Indah Permai 2, Satriamekar, Satria Indah Residence 2, Pesona Nusantara, Griya Satria, Bumi Satria Residence, Sarimukti, Suropati Residence, Rawakalong, Cluster Alamanda, Srijaya, Green Royale Residence, Griya Anugrah Mandiri, Satria Mekar Raya Residence, dan Sekitarnya.
+              </p>
+            </div>
+
+            <!-- Tambun Selatan -->
+            <div class="rounded-2xl bg-brandBlue/10 dark:bg-white/5 border border-brandBlue/20 dark:border-brandYellow/25 p-5 sm:p-6">
+              <div class="flex items-center gap-2.5 mb-3">
+                <span class="w-8 h-8 rounded-lg bg-brandBlue text-brandYellow flex items-center justify-center text-sm shrink-0">
+                  <i class="fa-solid fa-map-location-dot"></i>
+                </span>
+                <h3 class="font-extrabold text-sm sm:text-base text-brandBlue dark:text-brandYellow uppercase tracking-wide">
+                  Melayani Tambun Selatan
+                </h3>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Mangunjaya, Griya Asri 1, Griya Asri 2, Graha Melasti, Graha Prima Baru, Graha Nirwana, Griya Indah, Samara, Tridaya Sakti, Kebayoran Residence, Setiamekar, Tambun Selatan, Cluster Alexander, Sumberjaya, Kp. Pulo, Cluster Griya Cantika, Permata Regensi Bekasi, Mutiara Residence, Cluster De'Sunrise Garden, Mekarsari, Cluster Eternal Park, Cluster Mutiara Residence, Kp. Buwek, Kp. Siluman, Cluster Platinum Garden, Cluster Casella Residence, Cluster Tridi Residence, Perumahan Cluster Papan Indah, Cluster Pesona Mangun Jaya, Cluster Lavender Taman Raya, Cluster Sejahtera Residence Sumberjaya, Cluster Festive Garden, Lambangsari, Jejalen, Perumahan Papan Mas, Puri Cendana, Cluster Insani Residence, Cluster Permata Pelangi Village, Cluster Kasablanka Residence, Kp. Bulu, Muktiwari Cibitung, Cluster Ria Persada Tridaya, Cluster Bima Green, Cluster Istiqlal 1, Taman Puri Cendana 2, Cluster Oxxydav Setiadarma, Grandwisata, Setiadarma, Cluster Fontania, Cluster Romantic Sunset, Cluster Rabbani Residence, Taman Tridaya Indah 2, Taman Tridaya, Taman Tridaya Indah 1, Villa Bekasi Indah 1, Vila Bekasi Indah 2, Kalibaru, dan Sekitarnya.
+              </p>
+            </div>
           </div>
         </div>
       </div>
