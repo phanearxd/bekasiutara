@@ -30,10 +30,12 @@
         extend: {
           fontFamily: { sans: ['Inter', 'sans-serif'] },
           colors: {
-            deepNavy: '#101E32',
-            midnight: '#080D16',
-            emeraldBrand: '#087F68',
-            silverText: '#EAF0F4'
+            brandNavy: '#0B1220',
+            brandBlue: '#0D9488',
+            brandSky: '#22D3EE',
+            brandYellow: '#F59E0B',
+            brandGold: '#D97706',
+            brandLight: '#F4F7FA'
           }
         }
       }
@@ -50,45 +52,25 @@
         "name": "Sedot WC Tambun Utara",
         "description": "Jasa pembersih septictank dan sedot WC di Karangsatria, Kec. Tambun Utara, Kabupaten Bekasi.",
         "telephone": "+62895636324037",
-        "url": "https://sedotwctambunutara.phanear.my.id/",
-        "openingHours": "Mo-Su 07:00-17:00",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Jl. Raya Bumi Anggrek No.21, Karangsatria",
-          "addressLocality": "Kec. Tambun Utara, Kabupaten Bekasi",
-          "addressRegion": "Jawa Barat",
-          "postalCode": "17510",
-          "addressCountry": "ID"
-        },
-        "areaServed": ["Karangsatria", "Tambun Utara", "Kabupaten Bekasi"]
-      },
-      {
-        "@type": "Service",
-        "serviceType": "Jasa Pembersih Septictank",
-        "provider": { "@type": "LocalBusiness", "name": "Sedot WC Tambun Utara" },
-        "areaServed": "Tambun Utara, Kabupaten Bekasi"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Berapa harga jasa sedot WC?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Biaya disesuaikan dengan jenis layanan, kondisi septic tank, akses lokasi, serta kebutuhan pengerjaan. Silakan hubungi admin untuk mendapatkan estimasi sebelum jadwal dikonfirmasi."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Apakah melayani wilayah Tambun Utara?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ya, kami melayani jasa pembersih septictank di Karangsatria, Kecamatan Tambun Utara, Kabupaten Bekasi dan area sekitarnya pada jam 07:00 - 17:00."
-            }
-          }
-        ]
-      }
+      border: 1px solid rgba(13, 148, 136, 0.16);
+      box-shadow:
+        0 18px 40px -18px rgba(11, 18, 32, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+    .dark .liquid-glass {
+      background: linear-gradient(145deg, rgba(13, 148, 136, 0.24), rgba(11, 18, 32, 0.78));
+      backdrop-filter: blur(24px) saturate(175%);
+      -webkit-backdrop-filter: blur(24px) saturate(175%);
+      border: 1px solid rgba(34, 211, 238, 0.18);
+      box-shadow:
+        0 22px 48px -20px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12),
+        inset 0 -1px 0 rgba(245, 158, 11, 0.18);
+    }
+    .liquid-glass:hover {
+      border-color: rgba(245, 158, 11, 0.5);
+    }
     ]
   }
   </script>
@@ -99,26 +81,29 @@
       overflow-x: hidden;
     }
 
-    /* Apple-inspired Liquid Glass */
+    /* Liquid Glass Theme (Blue & Yellow Accent) */
     .liquid-glass {
-      background: rgba(255, 255, 255, 0.8);
-      backdrop-filter: blur(24px) saturate(180%);
-      -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.72);
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid rgba(11, 59, 140, 0.14);
       box-shadow:
-        0 20px 45px -18px rgba(16, 30, 50, 0.14),
+        0 18px 40px -18px rgba(7, 26, 56, 0.18),
         inset 0 1px 0 rgba(255, 255, 255, 0.95);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
     }
     .dark .liquid-glass {
-      background: linear-gradient(145deg, rgba(16, 30, 50, 0.64), rgba(8, 13, 22, 0.7));
-      backdrop-filter: blur(26px) saturate(175%);
-      -webkit-backdrop-filter: blur(26px) saturate(175%);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: linear-gradient(145deg, rgba(11, 59, 140, 0.32), rgba(7, 26, 56, 0.72));
+      backdrop-filter: blur(24px) saturate(175%);
+      -webkit-backdrop-filter: blur(24px) saturate(175%);
+      border: 1px solid rgba(56, 189, 248, 0.18);
       box-shadow:
-        0 22px 50px -20px rgba(0, 0, 0, 0.75),
-        inset 0 1px 0 rgba(255, 255, 255, 0.14),
-        inset 0 -1px 0 rgba(8, 127, 104, 0.18);
+        0 22px 48px -20px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12),
+        inset 0 -1px 0 rgba(250, 204, 21, 0.16);
+    }
+    .liquid-glass:hover {
+      border-color: rgba(250, 204, 21, 0.45);
     }
 
     /* Smooth Scroll Reveal */
@@ -132,144 +117,110 @@
       transform: translateY(0) scale(1);
     }
 
-    /* Intro Animations */
-    @keyframes truckCross {
-      0% { transform: translateX(-110%); }
-      100% { transform: translateX(115%); }
-    }
-    .intro-truck-move {
-      animation: truckCross 3.2s cubic-bezier(0.25, 0.85, 0.35, 1) forwards;
-    }
-    @keyframes wheelSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    .wheel-spin {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: wheelSpin 0.28s linear infinite;
-    }
-    @keyframes dustFade {
-      0% { opacity: 0.65; transform: translateX(0) scale(0.8); }
-      100% { opacity: 0; transform: translateX(-34px) scale(1.6); }
-    }
-    .dust-puff {
-      animation: dustFade 0.65s ease-out infinite;
-    }
+    /* Animations */
     @keyframes floatSoft {
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-6px); }
     }
     .float-soft {
-      animation: floatSoft 3.5s ease-in-out infinite;
+      animation: floatSoft 3.8s ease-in-out infinite;
+    }
+    @keyframes csTalk {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1.25); }
+    }
+    .cs-mouth {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: csTalk 0.45s ease-in-out infinite;
+    }
+    @keyframes csWave {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(18deg); }
+    }
+    .cs-hand {
+      transform-box: fill-box;
+      transform-origin: bottom right;
+      animation: csWave 1.8s ease-in-out infinite;
+    }
+    @keyframes notifPop {
+      0% { opacity: 0; transform: translateY(8px) scale(0.95); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .cs-notif-pop {
+      animation: notifPop 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .intro-truck-move, .wheel-spin, .dust-puff, .float-soft { animation: none !important; }
+      .float-soft, .cs-mouth, .cs-hand, .cs-notif-pop { animation: none !important; }
       .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
     }
 
-    /* Ambient Orbs */
+    /* Ambient Orbs (Blue, Sky & Yellow) */
     .ambient-orb {
       position: fixed;
       border-radius: 9999px;
-      filter: blur(100px);
+      filter: blur(105px);
       pointer-events: none;
       z-index: -1;
-      opacity: 0.22;
+      opacity: 0.24;
     }
   </style>
 </head>
-<body class="bg-[#F4F7FA] text-[#101E32] dark:bg-midnight dark:text-silverText antialiased selection:bg-emeraldBrand selection:text-white">
+<body class="bg-brandLight text-brandNavy dark:bg-brandNavy dark:text-slate-100 antialiased selection:bg-brandYellow selection:text-brandNavy">
 
   <!-- Ambient Liquid Orbs -->
-  <div class="ambient-orb w-96 h-96 bg-emeraldBrand -top-24 -left-24" aria-hidden="true"></div>
-  <div class="ambient-orb w-[28rem] h-[28rem] bg-[#163254] top-1/3 -right-32" aria-hidden="true"></div>
-  <div class="ambient-orb w-80 h-80 bg-emerald-700 bottom-0 left-1/4" aria-hidden="true"></div>
+  <div class="ambient-orb w-96 h-96 bg-brandBlue -top-20 -left-20" aria-hidden="true"></div>
+  <div class="ambient-orb w-[26rem] h-[26rem] bg-brandYellow top-1/4 -right-32 opacity-15" aria-hidden="true"></div>
+  <div class="ambient-orb w-80 h-80 bg-brandSky bottom-0 left-1/4 opacity-20" aria-hidden="true"></div>
 
   <!-- Scroll Progress Bar -->
   <div class="fixed top-0 left-0 right-0 h-1 z-[60] bg-transparent pointer-events-none">
-    <div id="scroll-progress" class="h-full w-0 bg-gradient-to-r from-emeraldBrand via-emerald-400 to-cyan-400 transition-[width] duration-75"></div>
-  </div>
-
-  <!-- INTRO ANIMASI MOBIL SEDOT WC -->
-  <div id="intro-overlay" class="hidden fixed inset-0 z-[100] bg-midnight text-silverText flex-col items-center justify-center px-6 transition-opacity duration-700 overflow-hidden">
-    <div id="intro-brand" class="text-center mb-8 opacity-0 transition-opacity duration-700">
-      <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-emeraldBrand/20 border border-emeraldBrand/40 text-emerald-400 text-2xl mb-4">
-        <i class="fa-solid fa-water"></i>
-      </div>
-      <p class="text-[11px] uppercase tracking-[0.28em] text-emerald-400 font-semibold mb-2">Welcome to</p>
-      <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Sedot WC Tambun Utara</h2>
-      <p class="text-xs sm:text-sm text-slate-400 mt-2">Jasa Pembersih Septictank</p>
-    </div>
-
-    <div class="relative w-full max-w-2xl h-32 overflow-hidden flex items-center">
-      <div class="absolute bottom-6 left-0 right-0 h-px bg-gradient-to-r from-transparent via-emeraldBrand/60 to-transparent"></div>
-      <div id="intro-truck-wrap" class="w-64 sm:w-72">
-        <svg viewBox="0 0 320 120" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg" aria-label="Truk Sedot WC Tambun Utara bergerak">
-          <circle cx="28" cy="96" r="6" fill="#94A3B8" class="dust-puff" />
-          <circle cx="14" cy="90" r="8" fill="#64748B" class="dust-puff" style="animation-delay:.22s" />
-          <line x1="0" y1="54" x2="36" y2="54" stroke="#087F68" stroke-width="2" stroke-linecap="round" opacity="0.6" />
-          <rect x="44" y="34" width="152" height="54" rx="22" fill="#101E32" stroke="#087F68" stroke-width="2.5" />
-          <text x="120" y="58" text-anchor="middle" fill="#EAF0F4" font-size="10.5" font-weight="800" font-family="Inter, sans-serif">SEDOT WC</text>
-          <text x="120" y="72" text-anchor="middle" fill="#34D399" font-size="9.5" font-weight="700" font-family="Inter, sans-serif">TAMBUN UTARA</text>
-          <rect x="200" y="44" width="68" height="44" rx="10" fill="#1E293B" stroke="#EAF0F4" stroke-width="1.5" />
-          <rect x="228" y="52" width="32" height="18" rx="3" fill="#38BDF8" fill-opacity="0.8" />
-          <rect x="260" y="74" width="8" height="7" rx="1.5" fill="#FDE047" />
-          <circle cx="80" cy="92" r="14" fill="#080D16" stroke="#94A3B8" stroke-width="4" class="wheel-spin" />
-          <circle cx="164" cy="92" r="14" fill="#080D16" stroke="#94A3B8" stroke-width="4" class="wheel-spin" />
-          <circle cx="240" cy="92" r="14" fill="#080D16" stroke="#94A3B8" stroke-width="4" class="wheel-spin" />
-        </svg>
-      </div>
-    </div>
-
-    <button id="skip-intro" type="button" class="mt-8 px-5 py-2 rounded-full text-xs font-semibold bg-white/10 hover:bg-white/20 border border-white/15 text-silverText transition">
-      Skip Intro
-    </button>
+    <div id="scroll-progress" class="h-full w-0 bg-gradient-to-r from-brandBlue via-brandSky to-brandYellow transition-[width] duration-75"></div>
   </div>
 
   <!-- FLOATING LIQUID GLASS NAVBAR -->
   <header class="sticky top-0 z-50 px-3 sm:px-6 pt-3">
     <div class="max-w-7xl mx-auto liquid-glass rounded-2xl px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#beranda" class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-deepNavy to-emeraldBrand flex items-center justify-center text-white shadow-md">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brandBlue to-brandSky flex items-center justify-center text-brandYellow shadow-md">
           <i class="fa-solid fa-water text-sm"></i>
         </div>
         <div class="leading-tight">
           <span class="block font-extrabold text-sm tracking-tight">Sedot WC Tambun Utara</span>
-          <span class="block text-[9px] font-semibold uppercase tracking-widest text-emeraldBrand dark:text-emerald-400">Jasa Pembersih Septictank</span>
+          <span class="block text-[9px] font-bold uppercase tracking-widest text-brandBlue dark:text-brandYellow">Jasa Pembersih Septictank</span>
         </div>
       </a>
 
       <nav class="hidden lg:flex items-center gap-5 text-sm font-medium">
-        <a href="#beranda" class="hover:text-emeraldBrand dark:hover:text-emerald-400 transition" data-i18n="nav_home">Beranda</a>
-        <a href="#layanan" class="hover:text-emeraldBrand dark:hover:text-emerald-400 transition" data-i18n="nav_services">Layanan</a>
-        <a href="#keunggulan" class="hover:text-emeraldBrand dark:hover:text-emerald-400 transition" data-i18n="nav_why">Keunggulan</a>
-        <a href="#area" class="hover:text-emeraldBrand dark:hover:text-emerald-400 transition" data-i18n="nav_area">Area Layanan</a>
-        <a href="#faq" class="hover:text-emeraldBrand dark:hover:text-emerald-400 transition" data-i18n="nav_faq">FAQ</a>
-        <a href="#kontak" class="hover:text-emeraldBrand dark:hover:text-emerald-400 transition" data-i18n="nav_contact">Hubungi Kami</a>
+        <a href="#beranda" class="hover:text-brandBlue dark:hover:text-brandYellow transition" data-i18n="nav_home">Beranda</a>
+        <a href="#layanan" class="hover:text-brandBlue dark:hover:text-brandYellow transition" data-i18n="nav_services">Layanan</a>
+        <a href="#keunggulan" class="hover:text-brandBlue dark:hover:text-brandYellow transition" data-i18n="nav_why">Keunggulan</a>
+        <a href="#area" class="hover:text-brandBlue dark:hover:text-brandYellow transition" data-i18n="nav_area">Area Layanan</a>
+        <a href="#faq" class="hover:text-brandBlue dark:hover:text-brandYellow transition" data-i18n="nav_faq">FAQ</a>
+        <a href="#kontak" class="hover:text-brandBlue dark:hover:text-brandYellow transition" data-i18n="nav_contact">Hubungi Kami</a>
       </nav>
 
       <div class="flex items-center gap-2">
-        <button id="lang-toggle" type="button" aria-label="Ganti Bahasa" class="px-2.5 h-9 rounded-xl bg-black/5 dark:bg-white/10 text-xs font-bold hover:bg-emeraldBrand hover:text-white transition">
+        <button id="lang-toggle" type="button" aria-label="Ganti Bahasa" class="px-2.5 h-9 rounded-xl bg-brandBlue/10 dark:bg-white/10 text-xs font-bold hover:bg-brandYellow hover:text-brandNavy transition">
           ID
         </button>
-        <button id="theme-toggle" type="button" aria-label="Ganti Tema" class="w-9 h-9 rounded-xl bg-black/5 dark:bg-white/10 flex items-center justify-center hover:bg-emeraldBrand hover:text-white transition">
-          <i id="theme-icon" class="fa-solid fa-sun text-sm text-amber-400"></i>
+        <button id="theme-toggle" type="button" aria-label="Ganti Tema" class="w-9 h-9 rounded-xl bg-brandBlue/10 dark:bg-white/10 flex items-center justify-center hover:bg-brandYellow hover:text-brandNavy transition">
+          <i id="theme-icon" class="fa-solid fa-sun text-sm text-brandYellow"></i>
         </button>
-        <button id="mobile-menu-btn" type="button" aria-label="Menu Mobile" class="lg:hidden w-9 h-9 rounded-xl bg-black/5 dark:bg-white/10 flex items-center justify-center">
+        <button id="mobile-menu-btn" type="button" aria-label="Menu Mobile" class="lg:hidden w-9 h-9 rounded-xl bg-brandBlue/10 dark:bg-white/10 flex items-center justify-center">
           <i class="fa-solid fa-bars text-sm"></i>
         </button>
       </div>
     </div>
 
     <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 liquid-glass rounded-2xl p-4 space-y-2 text-sm font-medium">
-      <a href="#beranda" class="block py-1.5" data-i18n="nav_home">Beranda</a>
-      <a href="#layanan" class="block py-1.5" data-i18n="nav_services">Layanan</a>
-      <a href="#keunggulan" class="block py-1.5" data-i18n="nav_why">Keunggulan</a>
-      <a href="#area" class="block py-1.5" data-i18n="nav_area">Area Layanan</a>
-      <a href="#faq" class="block py-1.5" data-i18n="nav_faq">FAQ</a>
-      <a href="#kontak" class="block py-1.5" data-i18n="nav_contact">Hubungi Kami</a>
+      <a href="#beranda" class="block py-1.5 hover:text-brandYellow" data-i18n="nav_home">Beranda</a>
+      <a href="#layanan" class="block py-1.5 hover:text-brandYellow" data-i18n="nav_services">Layanan</a>
+      <a href="#keunggulan" class="block py-1.5 hover:text-brandYellow" data-i18n="nav_why">Keunggulan</a>
+      <a href="#area" class="block py-1.5 hover:text-brandYellow" data-i18n="nav_area">Area Layanan</a>
+      <a href="#faq" class="block py-1.5 hover:text-brandYellow" data-i18n="nav_faq">FAQ</a>
+      <a href="#kontak" class="block py-1.5 hover:text-brandYellow" data-i18n="nav_contact">Hubungi Kami</a>
     </div>
   </header>
 
@@ -278,34 +229,37 @@
     <section id="beranda" class="pt-14 pb-20 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8">
       <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-7 reveal visible">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full liquid-glass text-xs font-semibold text-emeraldBrand dark:text-emerald-400 mb-5">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full liquid-glass text-xs font-bold text-brandBlue dark:text-brandYellow mb-5">
+            <span class="w-2 h-2 rounded-full bg-brandYellow animate-pulse"></span>
             <span data-i18n="hero_region">Melayani Tambun Utara &amp; Sekitarnya • 07:00 - 17:00</span>
           </div>
-          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight" data-i18n="hero_title">
-            Jasa Pembersih Septictank &amp; Sedot WC Tambun Utara.
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+            <span data-i18n="hero_title_1">Jasa pembersih Septictank &amp;</span>
+            <span class="block text-brandBlue dark:text-brandYellow mt-1" data-i18n="hero_title_2">Saluran mampet</span>
           </h1>
+
           <p class="mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl" data-i18n="hero_desc">
             Sedot WC Tambun Utara hadir memberikan jasa pembersih septictank dengan pelayanan responsif, proses pemesanan mudah, serta mengutamakan kenyamanan setiap pelanggan.
           </p>
 
           <div class="mt-6 flex flex-wrap gap-3 text-xs sm:text-sm font-semibold">
             <span class="px-3.5 py-2 rounded-xl liquid-glass flex items-center gap-2">
-              <i class="fa-solid fa-award text-emeraldBrand dark:text-emerald-400"></i>
+              <i class="fa-solid fa-award text-brandBlue dark:text-brandYellow"></i>
               <span data-i18n="hero_pill_1">Profesional dalam pelayanan</span>
             </span>
             <span class="px-3.5 py-2 rounded-xl liquid-glass flex items-center gap-2">
-              <i class="fa-solid fa-file-invoice-dollar text-emeraldBrand dark:text-emerald-400"></i>
+              <i class="fa-solid fa-file-invoice-dollar text-brandBlue dark:text-brandYellow"></i>
               <span data-i18n="hero_pill_2">Harga transparan</span>
             </span>
             <span class="px-3.5 py-2 rounded-xl liquid-glass flex items-center gap-2">
-              <i class="fa-brands fa-whatsapp text-emeraldBrand dark:text-emerald-400"></i>
-              <span data-i18n="hero_pill_3">Respons cepat melalui WhatsApp</span>
+              <i class="fa-brands fa-whatsapp text-emerald-500 dark:text-emerald-400"></i>
+              <span data-i18n="hero_pill_3">Respons cepat via WhatsApp</span>
             </span>
           </div>
 
           <div class="mt-8 flex flex-col sm:flex-row gap-3">
-            <button type="button" data-wa-service="default" class="wa-btn inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-emeraldBrand hover:bg-emerald-700 text-white font-bold shadow-xl shadow-emerald-900/30 transition">
+            <button type="button" data-wa-service="default" class="wa-btn inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-brandYellow hover:bg-brandGold text-brandNavy font-extrabold shadow-xl shadow-yellow-500/20 transition">
               <i class="fa-brands fa-whatsapp text-lg"></i>
               <span data-i18n="hero_cta_1">PESAN LAYANAN SEKARANG</span>
             </button>
@@ -316,20 +270,19 @@
         </div>
 
         <div class="lg:col-span-5 reveal visible">
-          <div class="liquid-glass rounded-3xl p-4 sm:p-6 float-soft">
-            <!-- Foto armada & tim resmi Sedot WC Tambun Utara -->
-            <div class="relative overflow-hidden rounded-2xl border border-white/10">
+          <div class="liquid-glass rounded-3xl p-4 sm:p-5 float-soft border-2 border-brandYellow/30">
+            <div class="relative overflow-hidden rounded-2xl border border-brandSky/20 bg-brandBlue/20">
               <img
                 src="https://i.ibb.co.com/xKFKLZqn/IMG-20261217-WA0013.jpg"
                 alt="Armada Truk dan Tim Sedot WC Tambun Utara"
                 referrerpolicy="no-referrer"
                 class="w-full h-auto object-cover aspect-[4/3]"
-                onerror="this.onerror=null;this.src='https://placehold.co/600x450/101E32/EAF0F4?text=Foto+Armada+Belum+Terpasang';"
+                onerror="this.onerror=null;this.src='https://placehold.co/600x450/0B3B8C/FACC15?text=Sedot+WC+Tambun+Utara';"
               />
             </div>
-            <div class="mt-4 pt-3 border-t border-black/10 dark:border-white/10 flex items-center justify-between text-xs text-slate-500 dark:text-slate-300">
-              <span>Jasa Pembersih Septictank</span>
-              <span class="font-semibold text-emeraldBrand dark:text-emerald-400">07:00 - 17:00</span>
+            <div class="mt-4 pt-3 border-t border-brandBlue/15 dark:border-white/10 flex items-center justify-between text-xs">
+              <span class="font-semibold text-slate-600 dark:text-slate-300">Jasa Pembersih Septictank</span>
+              <span class="px-2.5 py-1 rounded-lg bg-brandYellow text-brandNavy font-extrabold">07:00 - 17:00</span>
             </div>
           </div>
         </div>
@@ -338,9 +291,9 @@
 
     <!-- CUSTOMER SERVICE CARD -->
     <section class="py-10 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-5xl mx-auto liquid-glass reveal rounded-3xl p-7 sm:p-10 flex flex-col md:flex-row items-center gap-6 justify-between border border-emeraldBrand/30">
+      <div class="max-w-5xl mx-auto liquid-glass reveal rounded-3xl p-7 sm:p-10 flex flex-col md:flex-row items-center gap-6 justify-between border border-brandYellow/35">
         <div class="flex items-start gap-4">
-          <div class="w-14 h-14 shrink-0 rounded-2xl bg-emeraldBrand text-white flex items-center justify-center text-3xl shadow-lg shadow-emerald-900/30">
+          <div class="w-14 h-14 shrink-0 rounded-2xl bg-brandBlue text-brandYellow flex items-center justify-center text-3xl shadow-lg">
             <i class="fa-brands fa-whatsapp"></i>
           </div>
           <div>
@@ -350,7 +303,7 @@
             </p>
           </div>
         </div>
-        <button type="button" data-wa-service="default" class="wa-btn shrink-0 px-6 py-3.5 rounded-2xl bg-emeraldBrand hover:bg-emerald-700 text-white font-bold text-sm shadow-lg transition flex items-center gap-2">
+        <button type="button" data-wa-service="default" class="wa-btn shrink-0 px-6 py-3.5 rounded-2xl bg-brandYellow hover:bg-brandGold text-brandNavy font-extrabold text-sm shadow-lg transition flex items-center gap-2">
           <i class="fa-brands fa-whatsapp text-lg"></i>
           <span data-i18n="cs_btn">CHAT ADMIN SEKARANG</span>
         </button>
@@ -373,12 +326,12 @@
       <div class="max-w-7xl mx-auto">
         <h2 class="text-2xl sm:text-3xl font-extrabold text-center reveal" data-i18n="why_title">Mengapa Mempercayakan Kebutuhan Sanitasi kepada Kami?</h2>
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-          <div class="liquid-glass reveal rounded-2xl p-6"><i class="fa-solid fa-bolt text-emeraldBrand dark:text-emerald-400 text-xl mb-3"></i><h3 class="font-bold" data-i18n="why_1">Pelayanan responsif</h3></div>
-          <div class="liquid-glass reveal rounded-2xl p-6"><i class="fa-solid fa-file-invoice-dollar text-emeraldBrand dark:text-emerald-400 text-xl mb-3"></i><h3 class="font-bold" data-i18n="why_2">Harga transparan</h3></div>
-          <div class="liquid-glass reveal rounded-2xl p-6"><i class="fa-solid fa-mobile-screen-button text-emeraldBrand dark:text-emerald-400 text-xl mb-3"></i><h3 class="font-bold" data-i18n="why_3">Proses pemesanan praktis</h3></div>
-          <div class="liquid-glass reveal rounded-2xl p-6"><i class="fa-solid fa-sparkles text-emeraldBrand dark:text-emerald-400 text-xl mb-3"></i><h3 class="font-bold" data-i18n="why_4">Mengutamakan kebersihan</h3></div>
-          <div class="liquid-glass reveal rounded-2xl p-6"><i class="fa-solid fa-screwdriver-wrench text-emeraldBrand dark:text-emerald-400 text-xl mb-3"></i><h3 class="font-bold" data-i18n="why_5">Penanganan sesuai kebutuhan</h3></div>
-          <div class="liquid-glass reveal rounded-2xl p-6"><i class="fa-brands fa-whatsapp text-emeraldBrand dark:text-emerald-400 text-xl mb-3"></i><h3 class="font-bold" data-i18n="why_6">Komunikasi mudah melalui WhatsApp</h3></div>
+          <div class="liquid-glass reveal rounded-2xl p-6 flex items-center gap-3.5"><i class="fa-solid fa-bolt text-brandBlue dark:text-brandYellow text-xl"></i><h3 class="font-bold" data-i18n="why_1">Pelayanan responsif</h3></div>
+          <div class="liquid-glass reveal rounded-2xl p-6 flex items-center gap-3.5"><i class="fa-solid fa-file-invoice-dollar text-brandBlue dark:text-brandYellow text-xl"></i><h3 class="font-bold" data-i18n="why_2">Harga transparan</h3></div>
+          <div class="liquid-glass reveal rounded-2xl p-6 flex items-center gap-3.5"><i class="fa-solid fa-mobile-screen-button text-brandBlue dark:text-brandYellow text-xl"></i><h3 class="font-bold" data-i18n="why_3">Proses pemesanan praktis</h3></div>
+          <div class="liquid-glass reveal rounded-2xl p-6 flex items-center gap-3.5"><i class="fa-solid fa-sparkles text-brandBlue dark:text-brandYellow text-xl"></i><h3 class="font-bold" data-i18n="why_4">Mengutamakan kebersihan</h3></div>
+          <div class="liquid-glass reveal rounded-2xl p-6 flex items-center gap-3.5"><i class="fa-solid fa-screwdriver-wrench text-brandBlue dark:text-brandYellow text-xl"></i><h3 class="font-bold" data-i18n="why_5">Penanganan sesuai kebutuhan</h3></div>
+          <div class="liquid-glass reveal rounded-2xl p-6 flex items-center gap-3.5"><i class="fa-brands fa-whatsapp text-emerald-500 dark:text-emerald-400 text-xl"></i><h3 class="font-bold" data-i18n="why_6">Komunikasi mudah melalui WhatsApp</h3></div>
         </div>
       </div>
     </section>
@@ -389,22 +342,22 @@
         <h2 class="text-2xl sm:text-3xl font-extrabold text-center reveal" data-i18n="proc_title">Proses Pemesanan Praktis</h2>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
           <div class="liquid-glass reveal rounded-2xl p-6">
-            <span class="w-9 h-9 rounded-full bg-emeraldBrand text-white font-bold flex items-center justify-center mb-3">1</span>
+            <span class="w-9 h-9 rounded-full bg-brandYellow text-brandNavy font-extrabold flex items-center justify-center mb-3">1</span>
             <h3 class="font-bold" data-i18n="proc_1_t">Hubungi Kami</h3>
             <p class="text-xs text-slate-600 dark:text-slate-300 mt-1" data-i18n="proc_1_d">Pelanggan menghubungi admin melalui WhatsApp.</p>
           </div>
           <div class="liquid-glass reveal rounded-2xl p-6">
-            <span class="w-9 h-9 rounded-full bg-emeraldBrand text-white font-bold flex items-center justify-center mb-3">2</span>
+            <span class="w-9 h-9 rounded-full bg-brandYellow text-brandNavy font-extrabold flex items-center justify-center mb-3">2</span>
             <h3 class="font-bold" data-i18n="proc_2_t">Konsultasi</h3>
             <p class="text-xs text-slate-600 dark:text-slate-300 mt-1" data-i18n="proc_2_d">Sampaikan keluhan dan kebutuhan layanan.</p>
           </div>
           <div class="liquid-glass reveal rounded-2xl p-6">
-            <span class="w-9 h-9 rounded-full bg-emeraldBrand text-white font-bold flex items-center justify-center mb-3">3</span>
+            <span class="w-9 h-9 rounded-full bg-brandYellow text-brandNavy font-extrabold flex items-center justify-center mb-3">3</span>
             <h3 class="font-bold" data-i18n="proc_3_t">Konfirmasi</h3>
             <p class="text-xs text-slate-600 dark:text-slate-300 mt-1" data-i18n="proc_3_d">Admin memberikan informasi biaya dan jadwal setelah kebutuhan diketahui.</p>
           </div>
           <div class="liquid-glass reveal rounded-2xl p-6">
-            <span class="w-9 h-9 rounded-full bg-emeraldBrand text-white font-bold flex items-center justify-center mb-3">4</span>
+            <span class="w-9 h-9 rounded-full bg-brandYellow text-brandNavy font-extrabold flex items-center justify-center mb-3">4</span>
             <h3 class="font-bold" data-i18n="proc_4_t">Pengerjaan</h3>
             <p class="text-xs text-slate-600 dark:text-slate-300 mt-1" data-i18n="proc_4_d">Tim melakukan layanan sesuai kesepakatan.</p>
           </div>
@@ -420,13 +373,13 @@
           <p class="mt-3 text-sm text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
             Jl. Raya Bumi Anggrek No.21, Karangsatria, Kec. Tambun Utara, Kabupaten Bekasi, Jawa Barat 17510.
           </p>
-          <p class="mt-2 text-xs font-semibold text-emeraldBrand dark:text-emerald-400">
+          <p class="mt-2 text-xs font-bold text-brandBlue dark:text-brandYellow">
             <i class="fa-regular fa-clock mr-1"></i> Jam Buka - Tutup: 07:00 - 17:00
           </p>
-          <div class="flex flex-wrap justify-center gap-2 mt-5 text-xs font-semibold">
-            <span class="px-3 py-1.5 rounded-lg bg-emeraldBrand/15 text-emeraldBrand dark:text-emerald-300">Karangsatria</span>
-            <span class="px-3 py-1.5 rounded-lg bg-emeraldBrand/15 text-emeraldBrand dark:text-emerald-300">Tambun Utara</span>
-            <span class="px-3 py-1.5 rounded-lg bg-emeraldBrand/15 text-emeraldBrand dark:text-emerald-300">Kabupaten Bekasi &amp; Sekitarnya</span>
+          <div class="flex flex-wrap justify-center gap-2 mt-5 text-xs font-bold">
+            <span class="px-3 py-1.5 rounded-lg bg-brandBlue text-brandYellow">Karangsatria</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brandBlue text-brandYellow">Tambun Utara</span>
+            <span class="px-3 py-1.5 rounded-lg bg-brandBlue text-brandYellow">Kabupaten Bekasi &amp; Sekitarnya</span>
           </div>
         </div>
       </div>
@@ -442,13 +395,13 @@
           </p>
         </div>
         <div class="grid md:grid-cols-2 gap-6 mt-10">
-          <div class="liquid-glass reveal rounded-3xl p-8 text-center border border-dashed border-emeraldBrand/40">
-            <i class="fa-regular fa-comment-dots text-3xl text-emeraldBrand dark:text-emerald-400 mb-3"></i>
+          <div class="liquid-glass reveal rounded-3xl p-8 text-center border border-dashed border-brandYellow/50">
+            <i class="fa-regular fa-comment-dots text-3xl text-brandBlue dark:text-brandYellow mb-3"></i>
             <h3 class="font-bold" data-i18n="testi_slot_1">Slot Ulasan Pelanggan Asli</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-2" data-i18n="testi_slot_1_d">Tambahkan tangkapan layar atau kutipan ulasan terverifikasi dari pelanggan setelah layanan selesai.</p>
           </div>
-          <div class="liquid-glass reveal rounded-3xl p-8 text-center border border-dashed border-emeraldBrand/40">
-            <i class="fa-regular fa-images text-3xl text-emeraldBrand dark:text-emerald-400 mb-3"></i>
+          <div class="liquid-glass reveal rounded-3xl p-8 text-center border border-dashed border-brandYellow/50">
+            <i class="fa-regular fa-images text-3xl text-brandBlue dark:text-brandYellow mb-3"></i>
             <h3 class="font-bold" data-i18n="testi_slot_2">Slot Dokumentasi Armada &amp; Pekerjaan</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-2" data-i18n="testi_slot_2_d">Unggah foto armada truk asli dan aktivitas tim lapangan Sedot WC Tambun Utara di sini.</p>
           </div>
@@ -471,10 +424,10 @@
         <p class="text-sm text-center text-slate-600 dark:text-slate-300 mt-2" data-i18n="form_desc">Data akan langsung diteruskan ke WhatsApp resmi Sedot WC Tambun Utara.</p>
         <form id="order-form" class="mt-7 space-y-4">
           <div class="grid sm:grid-cols-2 gap-4">
-            <input id="in-name" type="text" required data-i18n-placeholder="ph_name" placeholder="Nama Anda" class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-black/30 border border-black/10 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand" />
-            <input id="in-area" type="text" required data-i18n-placeholder="ph_area" placeholder="Kelurahan / Area (Tambun Utara)" class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-black/30 border border-black/10 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand" />
+            <input id="in-name" type="text" required data-i18n-placeholder="ph_name" placeholder="Nama Anda" class="w-full px-4 py-3 rounded-xl bg-white/70 dark:bg-black/30 border border-brandBlue/20 dark:border-white/15 text-sm focus:outline-none focus:ring-2 focus:ring-brandYellow" />
+            <input id="in-area" type="text" required data-i18n-placeholder="ph_area" placeholder="Kelurahan / Area (Tambun Utara)" class="w-full px-4 py-3 rounded-xl bg-white/70 dark:bg-black/30 border border-brandBlue/20 dark:border-white/15 text-sm focus:outline-none focus:ring-2 focus:ring-brandYellow" />
           </div>
-          <select id="in-service" class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-black/30 border border-black/10 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand">
+          <select id="in-service" class="w-full px-4 py-3 rounded-xl bg-white/70 dark:bg-black/30 border border-brandBlue/20 dark:border-white/15 text-sm focus:outline-none focus:ring-2 focus:ring-brandYellow">
             <option value="Sedot WC Rumah Tangga">Sedot WC Rumah Tangga</option>
             <option value="Sedot Septic Tank">Sedot Septic Tank</option>
             <option value="Sedot WC Perkantoran">Sedot WC Perkantoran</option>
@@ -482,8 +435,8 @@
             <option value="Penanganan Saluran WC Mampet">Penanganan Saluran WC Mampet</option>
             <option value="Perawatan Sistem Sanitasi">Perawatan Sistem Sanitasi</option>
           </select>
-          <textarea id="in-note" rows="3" data-i18n-placeholder="ph_note" placeholder="Keterangan tambahan (opsional)" class="w-full px-4 py-3 rounded-xl bg-black/5 dark:bg-black/30 border border-black/10 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand"></textarea>
-          <button type="submit" class="w-full py-3.5 rounded-2xl bg-emeraldBrand hover:bg-emerald-700 text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+          <textarea id="in-note" rows="3" data-i18n-placeholder="ph_note" placeholder="Keterangan tambahan (opsional)" class="w-full px-4 py-3 rounded-xl bg-white/70 dark:bg-black/30 border border-brandBlue/20 dark:border-white/15 text-sm focus:outline-none focus:ring-2 focus:ring-brandYellow"></textarea>
+          <button type="submit" class="w-full py-3.5 rounded-2xl bg-brandYellow hover:bg-brandGold text-brandNavy font-extrabold text-sm shadow-lg transition flex items-center justify-center gap-2">
             <i class="fa-brands fa-whatsapp text-lg"></i>
             <span data-i18n="form_btn">KIRIM VIA WHATSAPP</span>
           </button>
@@ -493,11 +446,11 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="border-t border-black/10 dark:border-white/10 py-12 px-4 sm:px-6 lg:px-8 text-sm mt-10">
+  <footer class="border-t border-brandBlue/15 dark:border-white/10 py-12 px-4 sm:px-6 lg:px-8 text-sm mt-10">
     <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
       <div>
         <h3 class="font-extrabold text-base">Sedot WC Tambun Utara</h3>
-        <p class="text-xs text-emeraldBrand dark:text-emerald-400 font-semibold mt-1">Jasa Pembersih Septictank</p>
+        <p class="text-xs text-brandBlue dark:text-brandYellow font-bold mt-1">Jasa Pembersih Septictank</p>
         <p class="text-xs text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
           Jl. Raya Bumi Anggrek No.21, Karangsatria, Kec. Tambun Utara, Kabupaten Bekasi, Jawa Barat 17510.
         </p>
@@ -505,31 +458,57 @@
       </div>
       <div>
         <h4 class="font-bold mb-2" data-i18n="footer_contact">Kontak Resmi</h4>
-        <p class="text-xs text-slate-600 dark:text-slate-400">WhatsApp: <a href="https://wa.me/62895636324037" target="_blank" rel="noopener" class="text-emeraldBrand dark:text-emerald-400 font-semibold hover:underline">0895-6363-24037</a></p>
+        <p class="text-xs text-slate-600 dark:text-slate-400">WhatsApp: <a href="https://wa.me/62895636324037" target="_blank" rel="noopener" class="text-brandBlue dark:text-brandYellow font-bold hover:underline">0895-6363-24037</a></p>
         <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Website: sedotwctambunutara.phanear.my.id</p>
       </div>
       <div>
         <h4 class="font-bold mb-2" data-i18n="footer_menu">Menu</h4>
         <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-slate-600 dark:text-slate-400">
-          <a href="#beranda" class="hover:text-emeraldBrand" data-i18n="nav_home">Beranda</a>
-          <a href="#keunggulan" class="hover:text-emeraldBrand" data-i18n="nav_why">Keunggulan</a>
-          <a href="#layanan" class="hover:text-emeraldBrand" data-i18n="nav_services">Layanan</a>
-          <a href="#area" class="hover:text-emeraldBrand" data-i18n="nav_area">Area Layanan</a>
-          <a href="#faq" class="hover:text-emeraldBrand" data-i18n="nav_faq">FAQ</a>
-          <a href="#kontak" class="hover:text-emeraldBrand" data-i18n="nav_contact">Hubungi Kami</a>
+          <a href="#beranda" class="hover:text-brandYellow" data-i18n="nav_home">Beranda</a>
+          <a href="#keunggulan" class="hover:text-brandYellow" data-i18n="nav_why">Keunggulan</a>
+          <a href="#layanan" class="hover:text-brandYellow" data-i18n="nav_services">Layanan</a>
+          <a href="#area" class="hover:text-brandYellow" data-i18n="nav_area">Area Layanan</a>
+          <a href="#faq" class="hover:text-brandYellow" data-i18n="nav_faq">FAQ</a>
+          <a href="#kontak" class="hover:text-brandYellow" data-i18n="nav_contact">Hubungi Kami</a>
         </div>
       </div>
     </div>
     <p class="text-center text-xs text-slate-500 mt-10">© 2026 Sedot WC Tambun Utara. All Rights Reserved.</p>
   </footer>
 
-  <!-- FLOATING WHATSAPP BUTTON -->
-  <button type="button" data-wa-service="default" aria-label="Chat WhatsApp Sedot WC Tambun Utara" class="wa-btn fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-emeraldBrand hover:bg-emerald-600 text-white shadow-2xl shadow-emerald-900/50 flex items-center justify-center text-3xl hover:scale-110 transition">
-    <i class="fa-brands fa-whatsapp"></i>
-  </button>
+  <!-- FLOATING CS ADMIN AVATAR & NOTIFICATION -->
+  <div id="cs-widget" class="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2">
+    <div id="cs-notif" class="hidden max-w-[230px] sm:max-w-[260px] liquid-glass rounded-2xl rounded-br-sm p-3 pr-7 relative border border-brandYellow/50 shadow-2xl cs-notif-pop">
+      <button id="cs-notif-close" type="button" aria-label="Tutup notifikasi" class="absolute top-1.5 right-2 text-slate-400 hover:text-brandYellow text-sm leading-none">&times;</button>
+      <p class="text-[10px] font-extrabold uppercase tracking-wider text-brandBlue dark:text-brandYellow flex items-center gap-1.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        Admin Online • 07:00-17:00
+      </p>
+      <p id="cs-notif-text" class="text-xs font-medium mt-1 leading-snug">
+        Halo Kak! Septictank penuh atau mampet? Konsultasi gratis yuk!
+      </p>
+    </div>
+
+    <button type="button" data-wa-service="default" aria-label="Chat Admin Sedot WC Tambun Utara" class="wa-btn relative w-16 h-16 rounded-full bg-gradient-to-br from-brandBlue to-blue-800 border-2 border-brandYellow shadow-2xl shadow-blue-950/60 flex items-center justify-center hover:scale-105 transition overflow-visible">
+      <span class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-emerald-400 border-2 border-brandNavy animate-pulse"></span>
+      <svg viewBox="0 0 64 64" class="w-14 h-14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M18 24a14 14 0 0 1 28 0v3H18z" fill="#071A38" stroke="#FACC15" stroke-width="2" />
+        <rect x="14" y="25" width="36" height="4" rx="2" fill="#0B3B8C" />
+        <circle cx="32" cy="34" r="11" fill="#FDE6C4" />
+        <path d="M21 33v4a2 2 0 0 1-2 2h0a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h0" fill="#071A38" />
+        <path d="M21 39q4 4 10 3" fill="none" stroke="#071A38" stroke-width="1.8" stroke-linecap="round" />
+        <circle cx="28" cy="32" r="1.5" fill="#071A38" />
+        <circle cx="36" cy="32" r="1.5" fill="#071A38" />
+        <ellipse cx="32" cy="38.5" rx="3.2" ry="2.2" fill="#B91C1C" class="cs-mouth" />
+        <path d="M18 56c0-7 6-11 14-11s14 4 14 11" fill="#0B3B8C" stroke="#FACC15" stroke-width="1.8" />
+        <path d="M28 45l4 5 4-5" fill="#FACC15" />
+        <circle cx="15" cy="48" r="4" fill="#FDE6C4" class="cs-hand" />
+      </svg>
+    </button>
+  </div>
 
   <!-- BACK TO TOP BUTTON -->
-  <button id="back-to-top" type="button" aria-label="Kembali ke atas" class="hidden fixed right-5 z-40 w-11 h-11 rounded-full liquid-glass items-center justify-center text-emeraldBrand dark:text-emerald-400 shadow-lg hover:scale-110 transition" style="bottom: 5.25rem;">
+  <button id="back-to-top" type="button" aria-label="Kembali ke atas" class="hidden fixed right-6 z-40 w-10 h-10 rounded-full liquid-glass items-center justify-center text-brandBlue dark:text-brandYellow shadow-lg hover:scale-110 transition" style="bottom: 5.5rem;">
     <i class="fa-solid fa-arrow-up text-sm"></i>
   </button>
 
@@ -562,9 +541,10 @@
         id: {
           nav_home: 'Beranda', nav_services: 'Layanan', nav_why: 'Keunggulan', nav_area: 'Area Layanan', nav_faq: 'FAQ', nav_contact: 'Hubungi Kami',
           hero_region: 'Melayani Tambun Utara & Sekitarnya • 07:00 - 17:00',
-          hero_title: 'Jasa Pembersih Septictank & Sedot WC Tambun Utara.',
+          hero_title_1: 'Jasa pembersih Septictank &',
+          hero_title_2: 'Saluran mampet',
           hero_desc: 'Sedot WC Tambun Utara hadir memberikan jasa pembersih septictank dengan pelayanan responsif, proses pemesanan mudah, serta mengutamakan kenyamanan setiap pelanggan.',
-          hero_pill_1: 'Profesional dalam pelayanan', hero_pill_2: 'Harga transparan', hero_pill_3: 'Respons cepat melalui WhatsApp',
+          hero_pill_1: 'Profesional dalam pelayanan', hero_pill_2: 'Harga transparan', hero_pill_3: 'Respons cepat via WhatsApp',
           hero_cta_1: 'PESAN LAYANAN SEKARANG', hero_cta_2: 'KONSULTASI GRATIS',
           cs_title: 'ADA KENDALA SANITASI? KAMI SIAP MEMBANTU!',
           cs_desc: 'Jangan biarkan masalah WC dan septic tank mengganggu kenyamanan Anda. Konsultasikan kebutuhan layanan Anda bersama tim Sedot WC Tambun Utara. Admin kami siap membantu memberikan informasi layanan, estimasi biaya, dan proses pemesanan.',
@@ -589,7 +569,8 @@
         en: {
           nav_home: 'Home', nav_services: 'Services', nav_why: 'Why Us', nav_area: 'Service Area', nav_faq: 'FAQ', nav_contact: 'Contact Us',
           hero_region: 'Serving Tambun Utara & Nearby Areas • 07:00 - 17:00',
-          hero_title: 'Septic Tank Cleaning & Pumping Services in Tambun Utara.',
+          hero_title_1: 'Septic Tank Cleaning &',
+          hero_title_2: 'Clogged Drain Service',
           hero_desc: 'Sedot WC Tambun Utara provides septic tank cleaning services with responsive support, easy booking, and customer comfort as our priority.',
           hero_pill_1: 'Professional service', hero_pill_2: 'Transparent pricing', hero_pill_3: 'Fast WhatsApp response',
           hero_cta_1: 'BOOK SERVICE NOW', hero_cta_2: 'FREE CONSULTATION',
@@ -644,16 +625,16 @@
             const desc = currentLang === 'en' ? s.desc_en : s.desc_id;
             return `
               <article class="liquid-glass reveal visible rounded-2xl p-6 flex flex-col">
-                <div class="w-12 h-12 rounded-xl bg-emeraldBrand/15 text-emeraldBrand dark:text-emerald-400 flex items-center justify-center text-xl mb-4">
+                <div class="w-12 h-12 rounded-xl bg-brandBlue/15 text-brandBlue dark:bg-brandYellow/15 dark:text-brandYellow flex items-center justify-center text-xl mb-4">
                   <i class="fa-solid ${s.icon}"></i>
                 </div>
                 <h3 class="font-bold text-lg">${title}</h3>
                 <p class="text-sm text-slate-600 dark:text-slate-300 mt-2 flex-1">${desc}</p>
                 <div class="mt-5 flex items-center gap-3">
-                  <button type="button" data-service-wa="${title}" class="service-wa-btn flex-1 py-2.5 px-3 rounded-xl bg-emeraldBrand hover:bg-emerald-700 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+                  <button type="button" data-service-wa="${title}" class="service-wa-btn flex-1 py-2.5 px-3 rounded-xl bg-brandYellow hover:bg-brandGold text-brandNavy text-xs font-extrabold transition flex items-center justify-center gap-1.5">
                     <i class="fa-brands fa-whatsapp"></i> ${currentLang === 'en' ? 'Order' : 'Pesan'}
                   </button>
-                  <a href="#kontak" class="py-2.5 px-3 rounded-xl bg-black/5 dark:bg-white/10 text-xs font-semibold hover:bg-black/10 dark:hover:bg-white/20 transition">
+                  <a href="#kontak" class="py-2.5 px-3 rounded-xl bg-brandBlue/10 dark:bg-white/10 text-xs font-semibold hover:bg-brandBlue/20 dark:hover:bg-white/20 transition">
                     ${currentLang === 'en' ? 'Details' : 'Detail'}
                   </a>
                 </div>
@@ -672,7 +653,7 @@
             <details class="liquid-glass reveal visible rounded-2xl p-5">
               <summary class="font-bold text-sm cursor-pointer list-none flex justify-between items-center gap-3">
                 <span>${currentLang === 'en' ? f.q_en : f.q_id}</span>
-                <i class="fa-solid fa-chevron-down text-xs text-emeraldBrand dark:text-emerald-400 shrink-0"></i>
+                <i class="fa-solid fa-chevron-down text-xs text-brandBlue dark:text-brandYellow shrink-0"></i>
               </summary>
               <p class="text-sm text-slate-600 dark:text-slate-300 mt-3">${currentLang === 'en' ? f.a_en : f.a_id}</p>
             </details>
@@ -707,7 +688,7 @@
           localStorage.setItem('cf_theme', dark ? 'dark' : 'light');
         } catch (e) { /* ignore storage error */ }
         if (themeIcon) {
-          themeIcon.className = dark ? 'fa-solid fa-sun text-sm text-amber-400' : 'fa-solid fa-moon text-sm text-deepNavy';
+          themeIcon.className = dark ? 'fa-solid fa-sun text-sm text-brandYellow' : 'fa-solid fa-moon text-sm text-brandNavy';
         }
       }
       let savedTheme = null;
@@ -762,37 +743,6 @@
         });
       }
 
-      // Intro Animation (Once per session)
-      const introOverlay = document.getElementById('intro-overlay');
-      const introBrand = document.getElementById('intro-brand');
-      const introTruckWrap = document.getElementById('intro-truck-wrap');
-      const skipIntroBtn = document.getElementById('skip-intro');
-
-      function closeIntro() {
-        if (!introOverlay) return;
-        introOverlay.style.opacity = '0';
-        setTimeout(() => introOverlay.classList.add('hidden'), 650);
-      }
-
-      let introSeen = false;
-      try {
-        introSeen = Boolean(sessionStorage.getItem('cf_intro_seen'));
-      } catch (e) {
-        introSeen = true;
-      }
-
-      if (introOverlay && !introSeen && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        try {
-          sessionStorage.setItem('cf_intro_seen', '1');
-        } catch (e) { /* ignore storage error */ }
-        introOverlay.classList.remove('hidden');
-        introOverlay.classList.add('flex');
-        setTimeout(() => { if (introBrand) introBrand.style.opacity = '1'; }, 150);
-        setTimeout(() => { if (introTruckWrap) introTruckWrap.classList.add('intro-truck-move'); }, 250);
-        setTimeout(closeIntro, 3600);
-      }
-      if (skipIntroBtn) skipIntroBtn.addEventListener('click', closeIntro);
-
       // Scroll Reveal
       if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver((entries) => {
@@ -832,6 +782,45 @@
           window.scrollTo({ top: 0, behavior: 'smooth' });
         });
       }
+
+      // CS Admin Rotating Notification
+      const csNotif = document.getElementById('cs-notif');
+      const csNotifText = document.getElementById('cs-notif-text');
+      const csNotifClose = document.getElementById('cs-notif-close');
+      const csMessages = {
+        id: [
+          'Halo Kak! Septictank penuh atau mampet? Konsultasi gratis yuk!',
+          'Admin siap melayani Tambun Utara & sekitarnya (07:00 - 17:00).',
+          'Klik saya untuk estimasi harga & jadwal cepat via WhatsApp!'
+        ],
+        en: [
+          'Hi! Full septic tank or clogged drain? Get a free consultation!',
+          'Admin is ready for Tambun Utara & nearby areas (07:00 - 17:00).',
+          'Tap me for quick price estimate & booking via WhatsApp!'
+        ]
+      };
+      let csMsgIndex = 0;
+      let csDismissed = false;
+
+      function showCsNotif() {
+        if (!csNotif || !csNotifText || csDismissed) return;
+        const list = csMessages[currentLang] || csMessages.id;
+        csNotifText.textContent = list[csMsgIndex % list.length];
+        csNotif.classList.remove('hidden');
+        csNotif.classList.remove('cs-notif-pop');
+        void csNotif.offsetWidth;
+        csNotif.classList.add('cs-notif-pop');
+        csMsgIndex += 1;
+      }
+
+      if (csNotifClose) {
+        csNotifClose.addEventListener('click', () => {
+          csDismissed = true;
+          if (csNotif) csNotif.classList.add('hidden');
+        });
+      }
+      setTimeout(showCsNotif, 1800);
+      setInterval(showCsNotif, 7500);
 
       applyLanguage(currentLang);
     })();
